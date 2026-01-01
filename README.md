@@ -33,19 +33,23 @@ This project consists of four microservices:
 1. **Start MySQL Server** (default configuration: root user, no password)
 
 2. **Start Eureka Server**
+
    ```bash
    cd eureka-server
    mvn spring-boot:run
    ```
+
    Access at: http://localhost:8761
 
 3. **Start Client Service**
+
    ```bash
    cd client
    mvn spring-boot:run
    ```
 
 4. **Start Car Service**
+
    ```bash
    cd car
    mvn spring-boot:run
@@ -60,15 +64,18 @@ This project consists of four microservices:
 ## API Endpoints
 
 ### Client Service
+
 - `GET /api/client` - Get all clients
 - `GET /api/client/{id}` - Get client by ID
 - `POST /api/client` - Create a new client
 
 ### Car Service
+
 - `GET /api/car` - Get all cars with client details
 - `GET /api/car/{id}` - Get car by ID with client details
 
 ### Via Gateway
+
 - `http://localhost:8888/SERVICE-CLIENT/api/client`
 - `http://localhost:8888/SERVICE-CAR/api/car`
 
@@ -91,6 +98,7 @@ Databases are automatically created on first run if they don't exist.
 ## Testing
 
 Use Postman or any HTTP client to test the endpoints. Start services in the following order:
+
 1. Eureka Server
 2. Client Service
 3. Car Service
